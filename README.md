@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Madhumitha! 👋
 
-<!--
-**MadhumithaManikandan028/Madhumithamanikandan028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Data Science Student
 
-Here are some ideas to get you started:
+💻 Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ABOUT ME
+
+🌱 Currently learning Python, Java and SQL.
+ 📊 Interested in Data Science and Data Analytics.
+💡 Passionate about technology and problem-solving.
+ 🚀 Always learning and improving my skills.
+
+TECHNICAL SKILLS 
+
+- Python
+- Java
+- SQL
+- Data Analytics
+
+EDUCATION 
+
+B.Sc. Data Science
+Shree Raghavendra Arts and Science College
+
+CONTACT WITH ME
+
+LinkedIn: https://www.linkedin.com/in/madhumitha-m-681576455
+
+✨ Learning Today, Building Tomorrow!🌱
